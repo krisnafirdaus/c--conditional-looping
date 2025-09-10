@@ -1,0 +1,14 @@
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/bin/Debug/net9.0/ConsoleApp1
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/bin/Debug/net9.0/ConsoleApp1.deps.json
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/bin/Debug/net9.0/ConsoleApp1.runtimeconfig.json
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/bin/Debug/net9.0/ConsoleApp1.dll
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/bin/Debug/net9.0/ConsoleApp1.pdb
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.GeneratedMSBuildEditorConfig.editorconfig
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.AssemblyInfoInputs.cache
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.AssemblyInfo.cs
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.csproj.CoreCompileInputs.cache
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.dll
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/obj/Debug/net9.0/refint/ConsoleApp1.dll
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.pdb
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/obj/Debug/net9.0/ConsoleApp1.genruntimeconfig.cache
+/Users/krisnafirdaus/Desktop/ccode/ConsoleApp1/obj/Debug/net9.0/ref/ConsoleApp1.dll
